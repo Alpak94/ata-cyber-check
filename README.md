@@ -20,14 +20,8 @@ On Windows PowerShell:
 ## Example Output
 *(Illustrative output format; see `ata_check.py` for exact checks)*
 
-> === ATA CYBER CHECK: example.com ===
-> [Ports]     80/tcp OPEN | 443/tcp OPEN
-> [TLS]       Valid (expires in 64 days)
-> [Headers]   Present: X-Content-Type-Options
-> [Headers]   Missing: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options
-
-## Why It Matters (SOC / Blue Team)
-Provides fast attack-surface visibility and helps L1 analysts quickly identify misconfigured web assets, exposed services, or expiring TLS certificates during routine triage.
-
-## Disclaimer
-For authorized testing and educational purposes only.
+=== ATA CYBER CHECK: example.com ===
+[Ports]     80/tcp OPEN | 443/tcp OPEN
+[TLS]       Valid (expires in 64 days)
+[Headers]   Present: X-Content-Type-Options
+[Headers]   Missing: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options
