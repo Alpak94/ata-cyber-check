@@ -12,5 +12,22 @@ Lightweight Python CLI tool for authorized perimeter checks: open port inspectio
 - Python 3.8+ (uses standard library only)
 
 ## Usage
-```bash
-python ata_check.py --target example.com
+`python ata_check.py --target example.com`
+
+On Windows PowerShell:
+`py .\ata_check.py --target example.com`
+
+## Example Output
+*(Illustrative output format; see `ata_check.py` for exact checks)*
+
+> === ATA CYBER CHECK: example.com ===
+> [Ports]     80/tcp OPEN | 443/tcp OPEN
+> [TLS]       Valid (expires in 64 days)
+> [Headers]   Present: X-Content-Type-Options
+> [Headers]   Missing: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options
+
+## Why It Matters (SOC / Blue Team)
+Provides fast attack-surface visibility and helps L1 analysts quickly identify misconfigured web assets, exposed services, or expiring TLS certificates during routine triage.
+
+## Disclaimer
+For authorized testing and educational purposes only.
