@@ -19,7 +19,7 @@ On Windows PowerShell:
 
 ## Example Output
 === ATA CYBER CHECK: example.com ===
-[Ports]     80/tcp OPEN | 443/tcp OPEN
-[TLS]       Valid (expires in 64 days)
-[Headers]   Present: X-Content-Type-Options
-[Headers]   Missing: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options
+[Ports]  80/tcp OPEN | 443/tcp OPEN
+[TLS]    Valid (expires in 64 days)
+[Headers] Present: X-Content-Type-Options
+[Headers] Missing: Strict-Transport-Security, Content-Security-Policy, X-Frame-Options
