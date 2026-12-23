@@ -18,8 +18,6 @@ On Windows PowerShell:
 `py .\ata_check.py --target example.com`
 
 ## Example Output
-*(Illustrative output format; see `ata_check.py` for exact checks)*
-
 === ATA CYBER CHECK: example.com ===
 [Ports]     80/tcp OPEN | 443/tcp OPEN
 [TLS]       Valid (expires in 64 days)
